@@ -1,6 +1,9 @@
-FROM tensorflow/tensorflow:latest-gpu
+# NOTE (Legacy / Archived):
+# This Dockerfile targets TensorFlow 1.2.1 (Python 3.5) from 2018.
+# `tensorflow/tensorflow:latest-gpu` now ships TensorFlow 2.x and `tensorflow-gpu==1.2.1`
+# is end-of-life. Kept for historical reference only.
 
-MAINTAINER Qhan <qhan@ailabs.tw>
+FROM tensorflow/tensorflow:latest-gpu
 
 ## -----------------------------------------------------------------------------
 ## Install libraries for brakground replacer

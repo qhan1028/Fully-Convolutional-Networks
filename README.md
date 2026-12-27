@@ -1,4 +1,7 @@
 # Fully Convolutional Networks for Portrait Matting
+
+> **Archived / Legacy Project (TensorFlow 1.x):** This repository was written in 2018–2019 for Python 3.5, `tensorflow-gpu==1.2.1`, and `scipy.misc` (all end-of-life / removed in modern releases). It is preserved for historical reference and is no longer actively maintained.
+
 ---
 ### Basic Knowledges
 * [Fully Convolutional Networks](http://simtalk.cn/2016/11/01/Fully-Convolutional-Networks/) (Chinese)
