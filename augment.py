@@ -47,8 +47,8 @@ def augment(np_image, flip_prob, aug_type, randoms):
     elif aug_type == 2:
         max_sft = 0.5
         max_dx, max_dy = int(w * max_sft), int(h * max_sft)
-        dx = int( randoms[0] * 2 - 1 ) * max_dx
-        dy = int( randoms[1] * 2 - 1 ) * max_dy
+        dx = int((randoms[0] * 2 - 1) * max_dx)
+        dy = int((randoms[1] * 2 - 1) * max_dy)
         sft_im = np.zeros_like(im)
         sft_im[s(dy):e(dy), s(dx):e(dx)] = im[s(-dy):e(-dy), s(-dx):e(-dx)] # crop
         im = sft_im
